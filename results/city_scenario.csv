@@ -1,0 +1,9 @@
+city,scenario,profit,profit_low,profit_high
+Bengaluru,Everyone pays the fee,75430.20367,42433.04957,108427.3578
+Bengaluru,Free for everyone,-109313.6898,-134131.916,-84495.46359
+Gurugram,Everyone pays the fee,-226502.2753,-249830.0819,-203174.4687
+Gurugram,Free for everyone,-304977.0061,-323468.068,-286485.9441
+Hyderabad,Everyone pays the fee,-210871.0988,-234934.2154,-186807.9822
+Hyderabad,Free for everyone,-316978.1591,-334717.783,-299238.5353
+Mumbai,Everyone pays the fee,-6085.745862,-36899.40494,24727.91321
+Mumbai,Free for everyone,-161126.1853,-184236.6602,-138015.7104

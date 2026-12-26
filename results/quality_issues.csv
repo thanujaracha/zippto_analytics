@@ -1,0 +1,7 @@
+no,issue,rows_affected,fix,why_it_matters
+1,UTC and IST times mixed,102224,"Added 5h30m to legacy_pos rows, which are stamped in UTC","Without this, orders land in the wrong hour and the night share is wrong"
+2,"City spelled in several ways, some with a hidden space at the end",102359,Trimmed spaces and mapped every spelling to one of 4 city names,City totals would be split into pieces
+3,Refunds stored as negative rows,10128,Linked each refund to its order through the -R ending,Refunds would be counted as extra orders
+4,Cancelled orders mixed in,8793,Left out of all metrics,They earned no money and were never delivered
+5,Duplicate rows,3702,Kept the first copy of each order_id,Orders and GMV would be counted twice
+6,Test orders,917,Removed rows where is_test is True,Fake Rs 1 orders would pull the averages down

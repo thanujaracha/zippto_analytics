@@ -1,0 +1,6 @@
+-r requirements.txt
+# Only needed to rebuild the results, run the tests or make the PDF
+scipy==1.17.1
+pytest==9.2.0
+reportlab==5.2.0
+matplotlib==3.11.2

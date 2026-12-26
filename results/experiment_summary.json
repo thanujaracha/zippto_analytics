@@ -1,0 +1,9 @@
+{
+  "verdict": "Free delivery loses money",
+  "bootstrap_runs": 2000,
+  "users_free_delivery": 21098,
+  "users_control": 20902,
+  "margin_difference": -12.47738668,
+  "margin_low": -14.15542694,
+  "margin_high": -10.79934642
+}

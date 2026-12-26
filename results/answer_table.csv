@@ -1,0 +1,13 @@
+no,question,answer,query_file
+1,How many delivered orders are there after cleaning (all 16 weeks)?,"316,981",sql/questions/q01.sql
+2,"Net GMV (GMV minus refunds) by city since launch, ranked.","Highest first: Bengaluru ₹32,123,772; Mumbai ₹29,164,027; Gurugram ₹17,017,373; Hyderabad ₹16,815,853",sql/questions/q02.sql
+3,Share of orders since launch that are night orders (%).,"16.89% (29,343 of 173,726)",sql/questions/q03.sql
+4,Average order value (GMV) of night and of day orders since launch.,"Night ₹475.08, day ₹575.30",sql/questions/q04.sql
+5,On-time % (delivered within the promised minutes) for night and day orders since launch.,"Night 80.31%, day 66.58%",sql/questions/q05.sql
+6,Contribution margin per order for night and day orders since launch.,"Night -₹21.52, day ₹97.17 (after refunds: -₹24.36 and ₹94.88)",sql/questions/q06.sql
+7,Which city has the most negative contribution margin per night order?,"Hyderabad, at -₹52.14 per night order",sql/questions/q07.sql
+8,"Night repeat rate: of customers with a night order since launch, what % placed 2 or more?","85.72% of 8,968 night customers",sql/questions/q08.sql
+9,Refund rate (refunded GMV as % of GMV) for night and day orders since launch.,"Night 2.72%, day 1.81%",sql/questions/q09.sql
+10,How many duplicate order rows did you remove?,"3,702",sql/questions/q10.sql
+11,How many raw rows have timestamps in UTC? (UTC rows end in Z; all come from legacy_pos),"102,224",sql/questions/q11.sql
+12,"Night orders per assigned user in each group since launch, and the % lift.","Free delivery 0.7467, control 0.6501, lift +14.9%",sql/questions/q12.sql

@@ -1,0 +1,11 @@
+check_name,problems
+"Duplicate copies that disagree on time, amount, customer or status",0
+City spellings not on our list,0
+Orders whose city differs from their store's city,0
+Orders with an unknown store,0
+Orders with an unknown rider,0
+Orders with an unknown customer,0
+Refunds with no matching delivered order,0
+Refunds larger than their order,0
+Night orders before launch,0
+Night orders from stores not open at night,0

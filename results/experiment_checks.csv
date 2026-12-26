@@ -1,0 +1,8 @@
+check,free_delivery,control,p_value
+Group sizes (expected 50/50),21098,20902,0.3388792392
+Orders per user before launch,3.407574178,3.41412305,0.8256813903
+GMV per user before launch (₹),1961.779445,1972.910632,0.5337231001
+Share of users in Bengaluru (%),34.3871457,34.05894173,0.4924894781
+Share of users in Gurugram (%),17.67466111,18.17051,0.4924894781
+Share of users in Hyderabad (%),17.66518153,17.84996651,0.4924894781
+Share of users in Mumbai (%),30.27301166,29.92058176,0.4924894781

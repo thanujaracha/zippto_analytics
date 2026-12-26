@@ -1,0 +1,4 @@
+row_type,is_test,duplicates_removed
+Order rows,False,3562
+Order rows,True,17
+Refund rows,False,123

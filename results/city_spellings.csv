@@ -1,0 +1,14 @@
+raw_spelling,has_hidden_space,fixed_to,raw_rows
+Bengaluru,False,Bengaluru,80300
+bengaluru ,True,Bengaluru,11624
+Bangalore,False,Bengaluru,11578
+BLR,False,Bengaluru,11501
+Gurugram,False,Gurugram,42640
+Gurgaon,False,Gurugram,9228
+gurugram,False,Gurugram,9088
+Hyderabad,False,Hyderabad,42111
+hyderabad ,True,Hyderabad,9041
+Hyd,False,Hyderabad,9035
+Mumbai,False,Mumbai,72839
+Bombay,False,Mumbai,15687
+mumbai,False,Mumbai,15577

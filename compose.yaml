@@ -1,0 +1,7 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"   # open http://localhost:8501; only this laptop can reach it
+    volumes:
+      - .:/app                  # share this folder, so edits and rebuilt results are kept
